@@ -1,18 +1,15 @@
-use std::io;
-use std::io::prelude::*;
-use std::fs::File;
+use std::fs::read_to_string;
 
-fn main() -> io::Result<()> {
-    
-    println!("reading...");
+fn read_lines(filename: &str) -> Vec<String> {
+    let mut result = Vec::new();
 
-    let mut f = File::open("error.txt")?;
-    let mut buffer = [0; 4000];
+    for line in read_to_string(filename).unwrap().lines() {
+        result.push(line.to_string())
+    }
 
-    let mut buffer = String::new();
-    f.read_to_string(&mut buffer)?;
-    
-    println!("{:?}", buffer);
+    result
+}
 
-    Ok(())
+fn main() {
+    let result = read_lines("error.txt");
 }
