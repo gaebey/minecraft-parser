@@ -1,0 +1,20 @@
+[12:00:10] [main/INFO]: Done (9.432s)! For help, type "help"
+[12:03:12] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2456ms behind
+[12:03:15] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3120ms behind
+[12:04:45] [Server thread/WARN]: Plugin Essentials took too long to respond
+[12:04:46] [Server thread/WARN]: Plugin WorldGuard has delayed the server tick
+[12:05:20] [Server thread/ERROR]: Failed to save player data
+[12:05:20] [Server thread/ERROR]: java.io.IOException: Permission denied
+[12:07:44] [main/ERROR]: Exception during server startup
+[12:07:44] [main/ERROR]: java.lang.NullPointerException: Cannot invoke method on null object
+[12:07:44] [main/ERROR]:     at net.minecraft.server.Main.loadWorld(Main.java:245)
+[12:07:44] [main/ERROR]:     at net.minecraft.server.Main.main(Main.java:87)
+[12:08:31] [Server thread/WARN]: Reloading plugins is not recommended
+[12:09:15] [Server thread/ERROR]: Could not pass event PlayerMoveEvent to ExamplePlugin
+[12:09:15] [Server thread/ERROR]: java.lang.IllegalStateException: Player data missing
+[12:09:15] [Server thread/ERROR]:     at com.example.plugin.PlayerManager.getPlayer(PlayerManager.java:58)
+[12:09:15] [Server thread/ERROR]:     at com.example.plugin.Events.onMove(Events.java:102)
+[12:11:25] [Server thread/WARN]: Failed to verify username
+[12:11:25] [Server thread/WARN]: Authentication servers unavailable
+[12:12:40] [Server thread/ERROR]: Network error while communicating with session server
+[12:12:40] [Server thread/ERROR]: java.net.ConnectException: Connection timed out

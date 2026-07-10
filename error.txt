@@ -1,89 +1,62 @@
-[14:22:31] [main/INFO]: Loading Minecraft 1.20.4 with Fabric Loader 0.15.11
-[14:22:31] [main/INFO]: Loading 84 mods:
-[14:22:31] [main/INFO]: - fabric-api 0.97.0+1.20.4
-[14:22:31] [main/INFO]: - sodium 0.5.8
-[14:22:31] [main/INFO]: - lithium 0.12.1
-[14:22:31] [main/INFO]: - iris 1.7.0
-[14:22:32] [main/WARN]: Mod "examplemod" uses deprecated API.
-[14:22:33] [Render thread/INFO]: OpenGL Vendor: NVIDIA Corporation
-[14:22:33] [Render thread/INFO]: OpenGL Renderer: NVIDIA GeForce RTX 4070
-[14:22:33] [Render thread/INFO]: OpenGL Version: 4.6.0 NVIDIA 555.85
+[12:00:01] [main/INFO]: Starting Minecraft server version 1.20.1
+[12:00:02] [main/INFO]: Loading server properties
+[12:00:03] [main/INFO]: Default game type: SURVIVAL
+[12:00:03] [main/INFO]: Generating keypair
+[12:00:04] [main/INFO]: Starting Minecraft server on *:25565
+[12:00:05] [main/INFO]: Using default channel type
+[12:00:05] [main/INFO]: Preparing level "world"
+[12:00:06] [main/INFO]: Preparing start region for dimension minecraft:overworld
+[12:00:07] [Worker-Main-1/INFO]: Preparing spawn area: 35%
+[12:00:08] [Worker-Main-1/INFO]: Preparing spawn area: 78%
+[12:00:09] [Worker-Main-1/INFO]: Preparing spawn area: 100%
+[12:00:10] [main/INFO]: Done (9.432s)! For help, type "help"
 
-[14:22:35] [Worker-Main-2/WARN]: Missing sound event minecraft:block.fake_block.break
+[12:01:14] [Server thread/INFO]: Player Steve joined the game
+[12:01:15] [Server thread/INFO]: Steve has made the advancement [Stone Age]
+[12:02:01] [Server thread/INFO]: Player Alex joined the game
+[12:02:35] [Server thread/INFO]: Steve teleported to Alex
+[12:03:12] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2456ms behind
+[12:03:15] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3120ms behind
+[12:03:30] [Server thread/INFO]: Saving world
+[12:03:35] [Server thread/INFO]: Save complete
 
-[14:22:37] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[12:04:45] [Server thread/WARN]: Plugin Essentials took too long to respond
+[12:04:46] [Server thread/WARN]: Plugin WorldGuard has delayed the server tick
+[12:05:20] [Server thread/ERROR]: Failed to save player data
+[12:05:20] [Server thread/ERROR]: java.io.IOException: Permission denied
+[12:05:21] [Server thread/INFO]: Retrying player data save
 
-[14:22:40] [Render thread/ERROR]: Unreported exception thrown!
-java.lang.RuntimeException: Failed to load resource
-    at net.minecraft.client.texture.TextureManager.loadTexture(TextureManager.java:211)
-    at net.minecraft.client.render.GameRenderer.reload(GameRenderer.java:405)
-    at net.minecraft.client.MinecraftClient.reloadResources(MinecraftClient.java:1805)
-    at net.minecraft.client.MinecraftClient.run(MinecraftClient.java:1123)
-Caused by: java.io.FileNotFoundException: assets/examplemod/textures/gui/button.png
-    at java.base/java.io.FileInputStream.open0(Native Method)
-    at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
-    at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
-    at net.minecraft.resource.ResourceManager.getResource(ResourceManager.java:87)
-    ... 4 more
+[12:06:10] [Server thread/INFO]: Player Steve was slain by Zombie
+[12:06:55] [Server thread/INFO]: Player Alex left the game
+[12:07:02] [Server thread/INFO]: Player Steve left the game
 
-[14:22:42] [Render thread/ERROR]: Encountered an unexpected exception
+[12:07:44] [main/ERROR]: Exception during server startup
+[12:07:44] [main/ERROR]: java.lang.NullPointerException: Cannot invoke method on null object
+[12:07:44] [main/ERROR]:     at net.minecraft.server.Main.loadWorld(Main.java:245)
+[12:07:44] [main/ERROR]:     at net.minecraft.server.Main.main(Main.java:87)
 
-net.minecraft.util.crash.CrashException: Rendering screen
-    at net.minecraft.client.render.GameRenderer.render(GameRenderer.java:1024)
-    at net.minecraft.client.MinecraftClient.render(MinecraftClient.java:1284)
-    at net.minecraft.client.MinecraftClient.run(MinecraftClient.java:890)
-    at net.minecraft.client.main.Main.main(Main.java:256)
+[12:08:30] [Server thread/INFO]: Reloading server configuration
+[12:08:31] [Server thread/WARN]: Reloading plugins is not recommended
+[12:08:32] [Server thread/INFO]: Loaded plugin Essentials v2.20.1
+[12:08:32] [Server thread/INFO]: Loaded plugin WorldGuard v7.0.9
 
-Caused by: java.lang.NullPointerException: Cannot invoke "net.minecraft.client.gui.widget.ButtonWidget.render()" because "button" is null
-    at com.example.examplemod.gui.CustomScreen.render(CustomScreen.java:72)
-    at net.minecraft.client.gui.screen.Screen.render(Screen.java:215)
-    ... 8 more
+[12:09:15] [Server thread/ERROR]: Could not pass event PlayerMoveEvent to ExamplePlugin
+[12:09:15] [Server thread/ERROR]: java.lang.IllegalStateException: Player data missing
+[12:09:15] [Server thread/ERROR]:     at com.example.plugin.PlayerManager.getPlayer(PlayerManager.java:58)
+[12:09:15] [Server thread/ERROR]:     at com.example.plugin.Events.onMove(Events.java:102)
 
----- Minecraft Crash Report ----
-// Oops.
+[12:10:00] [Server thread/INFO]: Autosaving world
+[12:10:04] [Server thread/INFO]: Saved world "world"
+[12:10:05] [Server thread/INFO]: Saved 124 chunks
+[12:11:22] [Server thread/INFO]: Player Herobrine joined the game
+[12:11:25] [Server thread/WARN]: Failed to verify username
+[12:11:25] [Server thread/WARN]: Authentication servers unavailable
 
-Time: 2026-07-09 14:22:42
-Description: Rendering screen
+[12:12:40] [Server thread/ERROR]: Network error while communicating with session server
+[12:12:40] [Server thread/ERROR]: java.net.ConnectException: Connection timed out
 
-java.lang.NullPointerException: Cannot invoke "net.minecraft.client.gui.widget.ButtonWidget.render()" because "button" is null
-
-A detailed walkthrough of the error, its code path and all known details is as follows:
----------------------------------------------------------------------------------------
-
--- Head --
-Thread: Render thread
-Stacktrace:
-    at com.example.examplemod.gui.CustomScreen.render(CustomScreen.java:72)
-
--- Screen Details --
-Details:
-    Screen name: com.example.examplemod.gui.CustomScreen
-    Mouse location: Scaled: (421, 198)
-    Screen size: Scaled: (854, 480)
-
--- System Details --
-Details:
-    Minecraft Version: 1.20.4
-    Minecraft Version ID: 1.20.4
-    Operating System: Windows 11 (amd64) version 10.0
-    Java Version: 21.0.2, Eclipse Adoptium
-    Java VM Version: OpenJDK 64-Bit Server VM
-    Memory: 1563 MB / 4096 MB up to 8192 MB
-    CPUs: 16
-    Processor Vendor: GenuineIntel
-    Processor Name: Intel(R) Core(TM) i7-13700K
-    Graphics Card: NVIDIA GeForce RTX 4070
-    Graphics Driver Version: 555.85
-    JVM Flags: 3 total; -Xmx8G -Xms2G -XX:+UseG1GC
-
-Loaded Mods:
-    fabric-api: Fabric API 0.97.0
-    sodium: Sodium 0.5.8
-    lithium: Lithium 0.12.1
-    iris: Iris 1.7.0
-    examplemod: Example Mod 2.1.0
-
-[14:22:43] [main/FATAL]: Game crashed! Crash report saved to:
-C:\Users\TestUser\AppData\Roaming\.minecraft\crash-reports\crash-2026-07-09_14.22.42-client.txt
-
-Process exited with code -1
+[12:13:00] [Server thread/INFO]: Stopping server
+[12:13:01] [Server thread/INFO]: Saving players
+[12:13:03] [Server thread/INFO]: Saving worlds
+[12:13:05] [Server thread/INFO]: ThreadedAnvilChunkStorage: All chunks are saved
+[12:13:06] [Server thread/INFO]: Server stopped
