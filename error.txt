@@ -1,0 +1,89 @@
+[14:22:31] [main/INFO]: Loading Minecraft 1.20.4 with Fabric Loader 0.15.11
+[14:22:31] [main/INFO]: Loading 84 mods:
+[14:22:31] [main/INFO]: - fabric-api 0.97.0+1.20.4
+[14:22:31] [main/INFO]: - sodium 0.5.8
+[14:22:31] [main/INFO]: - lithium 0.12.1
+[14:22:31] [main/INFO]: - iris 1.7.0
+[14:22:32] [main/WARN]: Mod "examplemod" uses deprecated API.
+[14:22:33] [Render thread/INFO]: OpenGL Vendor: NVIDIA Corporation
+[14:22:33] [Render thread/INFO]: OpenGL Renderer: NVIDIA GeForce RTX 4070
+[14:22:33] [Render thread/INFO]: OpenGL Version: 4.6.0 NVIDIA 555.85
+
+[14:22:35] [Worker-Main-2/WARN]: Missing sound event minecraft:block.fake_block.break
+
+[14:22:37] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+
+[14:22:40] [Render thread/ERROR]: Unreported exception thrown!
+java.lang.RuntimeException: Failed to load resource
+    at net.minecraft.client.texture.TextureManager.loadTexture(TextureManager.java:211)
+    at net.minecraft.client.render.GameRenderer.reload(GameRenderer.java:405)
+    at net.minecraft.client.MinecraftClient.reloadResources(MinecraftClient.java:1805)
+    at net.minecraft.client.MinecraftClient.run(MinecraftClient.java:1123)
+Caused by: java.io.FileNotFoundException: assets/examplemod/textures/gui/button.png
+    at java.base/java.io.FileInputStream.open0(Native Method)
+    at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+    at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+    at net.minecraft.resource.ResourceManager.getResource(ResourceManager.java:87)
+    ... 4 more
+
+[14:22:42] [Render thread/ERROR]: Encountered an unexpected exception
+
+net.minecraft.util.crash.CrashException: Rendering screen
+    at net.minecraft.client.render.GameRenderer.render(GameRenderer.java:1024)
+    at net.minecraft.client.MinecraftClient.render(MinecraftClient.java:1284)
+    at net.minecraft.client.MinecraftClient.run(MinecraftClient.java:890)
+    at net.minecraft.client.main.Main.main(Main.java:256)
+
+Caused by: java.lang.NullPointerException: Cannot invoke "net.minecraft.client.gui.widget.ButtonWidget.render()" because "button" is null
+    at com.example.examplemod.gui.CustomScreen.render(CustomScreen.java:72)
+    at net.minecraft.client.gui.screen.Screen.render(Screen.java:215)
+    ... 8 more
+
+---- Minecraft Crash Report ----
+// Oops.
+
+Time: 2026-07-09 14:22:42
+Description: Rendering screen
+
+java.lang.NullPointerException: Cannot invoke "net.minecraft.client.gui.widget.ButtonWidget.render()" because "button" is null
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+    at com.example.examplemod.gui.CustomScreen.render(CustomScreen.java:72)
+
+-- Screen Details --
+Details:
+    Screen name: com.example.examplemod.gui.CustomScreen
+    Mouse location: Scaled: (421, 198)
+    Screen size: Scaled: (854, 480)
+
+-- System Details --
+Details:
+    Minecraft Version: 1.20.4
+    Minecraft Version ID: 1.20.4
+    Operating System: Windows 11 (amd64) version 10.0
+    Java Version: 21.0.2, Eclipse Adoptium
+    Java VM Version: OpenJDK 64-Bit Server VM
+    Memory: 1563 MB / 4096 MB up to 8192 MB
+    CPUs: 16
+    Processor Vendor: GenuineIntel
+    Processor Name: Intel(R) Core(TM) i7-13700K
+    Graphics Card: NVIDIA GeForce RTX 4070
+    Graphics Driver Version: 555.85
+    JVM Flags: 3 total; -Xmx8G -Xms2G -XX:+UseG1GC
+
+Loaded Mods:
+    fabric-api: Fabric API 0.97.0
+    sodium: Sodium 0.5.8
+    lithium: Lithium 0.12.1
+    iris: Iris 1.7.0
+    examplemod: Example Mod 2.1.0
+
+[14:22:43] [main/FATAL]: Game crashed! Crash report saved to:
+C:\Users\TestUser\AppData\Roaming\.minecraft\crash-reports\crash-2026-07-09_14.22.42-client.txt
+
+Process exited with code -1
