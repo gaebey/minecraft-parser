@@ -135,12 +135,12 @@
 			"typeName": "shape"
 		},
 		{
-			"editingShapeId": "shape:40QrBo0fxfSi_TtFRQC_A",
+			"editingShapeId": "shape:05AkkE1-yYu-vwoXG8tHA",
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:40QrBo0fxfSi_TtFRQC_A"
+				"shape:05AkkE1-yYu-vwoXG8tHA"
 			],
-			"hoveredShapeId": null,
+			"hoveredShapeId": "shape:4vawOazKoXaq2RluuWKOO",
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -273,7 +273,7 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1502,
+				"w": 1481,
 				"h": 922
 			},
 			"insets": [
@@ -314,7 +314,7 @@
 			"props": {
 				"color": "black",
 				"size": "m",
-				"w": 193.671875,
+				"w": 243.453125,
 				"font": "draw",
 				"textAlign": "start",
 				"autoSize": true,
@@ -378,6 +378,26 @@
 												{
 													"type": "text",
 													"text": "add frontend"
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "listItem",
+									"attrs": {
+										"dir": "auto"
+									},
+									"content": [
+										{
+											"type": "paragraph",
+											"attrs": {
+												"dir": "auto"
+											},
+											"content": [
+												{
+													"type": "text",
+													"text": "add chat reading"
 												}
 											]
 										}
